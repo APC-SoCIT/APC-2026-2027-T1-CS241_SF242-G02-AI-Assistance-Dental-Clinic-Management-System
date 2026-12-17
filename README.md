@@ -1,6 +1,8 @@
-README
-!!!
-# 🦷 AI-Assisted Dental Clinic Management System
+# App Name: DentaFlow 🦷 
+
+# Project Name: AI-Assisted Dental Clinic Management System
+
+# By: Gentle IT Innovation
 
 An AI-Assisted desktop application designed to help dental clinics digitize patient records, streamline appointment management, and reduce missed appointments through predictive analytics and automated reminders.
 
@@ -46,11 +48,3 @@ An AI-Assisted desktop application designed to help dental clinics digitize pati
 The system aims to replace traditional paper-based record management with an intelligent digital platform that improves clinic efficiency, reduces administrative workload, and enhances patient care through AI-assisted automation.
 
 ---
-
-## Development Team
-
-- Jon Joseph Catipon
-- John Carlo Jancorda
-- Prince Jabez Reyes
-- Joachim Emanuelle Tan
-- John Lourd Marcus L. De Leon
